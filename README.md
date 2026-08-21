@@ -25,6 +25,7 @@ Kender du et dansk API der mangler på listen? Så send et pull request afsted e
 | -------------------------------------------------------------------------------------------------------------- |:----:| :------------: |
 | [Dansk Supermarked](https://developer.dansksupermarked.dk/v1/api/reference/overview/)                          | JSON | Private |
 | [SAXO.com](http://api.saxo.com/)                                                                               | XML | Private |
+| [Dandomain](https://support.dandomain.dk/webshop-hjaelp/api/api-documentation/) (API-nøgle skal oprettes af shopejer/support) | JSON | Private |
 
 
 ## Historie
@@ -42,6 +43,10 @@ Kender du et dansk API der mangler på listen? Så send et pull request afsted e
 | -------------------------------------------------------------------------------------------------------------- |:----:| :------------: |
 | [HostedShop](http://api-help.hostedshop.dk) (Wannafind & ScanNet)                                              | SOAP | Private |
 | [UnoEuro](https://www.unoeuro.com/docs/api.php)                                                                | JSON | Private |
+| [Simply.com](https://www.simply.com/en/docs/api/)                                                              | JSON | Private |
+| [ScanNet DNS](https://api.scannet.dk/dns/) (API-adgang skal oprettes via support)                              | JSON | Private |
+| [ScanNet Mail](https://api.scannet.dk/mail/) (API-adgang skal oprettes via support)                            | JSON | Private |
+| [ScanNet Invoicing](https://api.scannet.dk/invoicing/) (API-adgang skal oprettes via support)                  | JSON | Private |
 
 
 ## Medier
@@ -196,3 +201,23 @@ Det er gratis at bruge API'et, også selvom det kræver login etc.
 #### Private
 
 Du skal have en "relation" til firmaet der udstiller API'et, betalt eller ej.
+
+
+## MCP-servere
+
+Kender du en MCP (Model Context Protocol) server der giver AI-assistenter (Claude, ChatGPT m.fl.) adgang til et af API'erne ovenfor? Send et pull request! Listen dækker kun servere vi har kunnet verificere findes (officiel eller open source) — ikke spekulative/planlagte integrationer.
+
+| MCP-server | Dækker | Officiel/Community |
+| -------------------------------------------------------------------------------------------------------------- | ---- | ---- |
+| [Simply.com Public MCP](https://mcp.simply.com/public)                                                         | Simply.com – domænetjek, TLD-liste, order links (ingen login) | Officiel |
+| [Simply.com MCP v2](https://mcp.simply.com/v2)                                                                 | Simply.com – DNS, domæner, mailkonti, MySQL, hosting/servere (OAuth 2.1) | Officiel |
+| [FirmaAPI MCP Server](https://firmaapi.dk/blog/ai-adgang-til-dansk-cvr-api-med-mcp-server)                     | CVR-data / Virksomhedsdata – virksomhedsopslag, avanceret søgning, batch-opslag, personprofiler | Officiel |
+| [mcp-danish-cvr](https://github.com/robobobby/mcp-danish-cvr)                                                  | CVR-data (via cvrapi.dk) – virksomhedssøgning og -opslag | Community |
+| [mcp-cvr-dk](https://github.com/pipeworx-io/mcp-cvr-dk)                                                        | CVR-data – virksomhedsopslag via Pipeworx MCP-gateway | Community |
+| [mcp-nordic](https://github.com/robobobby/mcp-nordic)                                                          | CVR, DAWA, DMI-vejr og energipriser i ét (dk-cvr-modul m.fl.) | Community |
+| [mcp-dawa](https://github.com/itk-dev/mcp-dawa)                                                                | Danmarks Adressers Web API (DAWA) – adresse- og husnummersøgning | Community |
+| [billy-mcp-server](https://github.com/markhm/billy-mcp-server)                                                 | Billy – fakturaer, kontakter, produkter, betalinger | Community |
+| [dinero-mcp-server](https://github.com/Proviscale/dinero-mcp-server)                                           | Dinero – fakturaer, kontakter, bogføring | Community |
+| [e-conomic MCP-server](https://github.com/ever-works/awesome-mcp-servers/blob/master/details/e-conomic-mcp-server.md) | e-conomic – fakturaer, kunder, bilag (via Pipedream-connector) | Community |
+| [mcp-dst](https://github.com/Brokk-Sindre/mcp-dst)                                                             | Danmarks Statistik (Statistikbanken) – emner, tabeller, data i JSON/CSV | Community |
+| [Rejseplanen MCP Server](https://market.lobehub.com/s/plugins/shredderalex-rejseplanen-mcp-server)             | Rejseplanen – stationssøgning, ruteplanlægning, realtidsafgange | Community |
