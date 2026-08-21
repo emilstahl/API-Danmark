@@ -25,7 +25,15 @@ Kender du et dansk API der mangler på listen? Så send et pull request afsted e
 | -------------------------------------------------------------------------------------------------------------- |:----:| :------------: |
 | [Dansk Supermarked](https://developer.dansksupermarked.dk/v1/api/reference/overview/)                          | JSON | Private |
 | [SAXO.com](http://api.saxo.com/)                                                                               | XML | Private |
-| [Dandomain](https://support.dandomain.dk/webshop-hjaelp/api/api-documentation/) (API-nøgle skal oprettes af shopejer/support) | JSON | Private |
+| [Dandomain – Order](https://support.dandomain.dk/webshop-hjaelp/api/api-documentation/api-order/) (API-nøgle oprettes af shopejer) | JSON | Private |
+| [Dandomain – Customer](https://support.dandomain.dk/webshop-hjaelp/api/api-documentation/api-customer/) (API-nøgle oprettes af shopejer) | JSON | Private |
+| [Dandomain – Product](https://support.dandomain.dk/webshop-hjaelp/api/api-documentation/api-product/) (API-nøgle oprettes af shopejer) | JSON | Private |
+| [Dandomain – ProductData](https://support.dandomain.dk/webshop-hjaelp/api/api-documentation/api-productdata/) (API-nøgle oprettes af shopejer) | JSON | Private |
+| [Dandomain – ProductTag](https://support.dandomain.dk/webshop-hjaelp/api/api-documentation/api-producttag/) (API-nøgle oprettes af shopejer) | JSON | Private |
+| [Dandomain – Settings](https://support.dandomain.dk/webshop-hjaelp/api/api-documentation/api-settings/) (API-nøgle oprettes af shopejer) | JSON | Private |
+| [Dandomain – RelatedData](https://support.dandomain.dk/webshop-hjaelp/api/api-documentation/api-relateddata/) (API-nøgle oprettes af shopejer) | JSON | Private |
+| [Dandomain – Authentication](https://support.dandomain.dk/webshop-hjaelp/api/api-documentation/api-authentification/) (API-nøgle oprettes af shopejer) | JSON | Private |
+| [Dandomain – Online Reference](https://support.dandomain.dk/webshop-hjaelp/api/api-documentation/api-online-reference/) (API-nøgle oprettes af shopejer) | JSON | Private |
 
 
 ## Historie
