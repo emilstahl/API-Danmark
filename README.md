@@ -50,8 +50,7 @@ Kender du et dansk API der mangler på listen? Så send et pull request afsted e
 | API                                                                                                            | Type | Tilgængelighed |
 | -------------------------------------------------------------------------------------------------------------- |:----:| :------------: |
 | [HostedShop](http://api-help.hostedshop.dk) (Wannafind & ScanNet)                                              | SOAP | Private |
-| [UnoEuro](https://www.unoeuro.com/docs/api.php)                                                                | JSON | Private |
-| [Simply.com](https://www.simply.com/en/docs/api/)                                                              | JSON | Private |
+| [Simply.com](https://www.simply.com/en/docs/api/) (tidligere UnoEuro)                                                              | JSON | Private |
 | [ScanNet DNS](https://api.scannet.dk/dns/) (API-funktionen skal aktiveres af support)                              | JSON | Private |
 | [ScanNet Mail](https://api.scannet.dk/mail/) (API-funktionen skal aktiveres af support)                            | JSON | Private |
 | [ScanNet Invoicing](https://api.scannet.dk/invoicing/) (API-funktionen skal aktiveres af support)                  | JSON | Private |
