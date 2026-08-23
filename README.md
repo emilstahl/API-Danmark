@@ -41,14 +41,14 @@ Kender du et dansk API der mangler på listen? Så send et pull request afsted e
 | API                                                                                                            | Type | Tilgængelighed |
 | -------------------------------------------------------------------------------------------------------------- |:----:| :------------: |
 | [HostedShop](http://api-help.hostedshop.dk) (Wannafind & ScanNet)                                              | SOAP | Private |
-| [UnoEuro](https://www.unoeuro.com/docs/api.php)                                                                | JSON | Private |
+| [UnoEuro (nu Simply.com)](https://www.simply.com/en/docs/api/)                                                                | JSON | Private |
 
 
 ## Medier
 
 | API                                                                                                            | Type | Tilgængelighed |
 | -------------------------------------------------------------------------------------------------------------- |:----:| :------------: |
-| [DR](http://www.dr.dk/mu-online/)                                                                              | JSON | Public |
+| [DR](https://developer.dr.dk/)                                                                              | JSON | Public |
 | [TV2 Vejret API](https://vejret-api.tv2.dk) (Private API)                                                      | JSON/XML | Private |
 | [Vejret i din by](http://vejr.eu/pages/api-documentation)                                                      | JSON | Public |
 
@@ -104,7 +104,7 @@ Kender du et dansk API der mangler på listen? Så send et pull request afsted e
 | [Dinero](https://api.dinero.dk/docs)                                                                           | JSON | Private |
 | [e-conomic](https://restdocs.e-conomic.com)                                                                    | JSON | Private |
 | [DynAccount](https://dynaccount.dk/funktioner/api-integration/)                                                | JSON | Private |
-| [Uniconta](http://www.uniconta.com/da/uniconta-api/)                                                           | .NET | Private |
+| [Uniconta](https://www.uniconta.com/developers/)                                                           | .NET | Private |
 | [Visma](https://developer.vismaonline.com/)                                                                    | JSON | Private |
 
 ## Lønsystemer
@@ -175,7 +175,7 @@ Kender du et dansk API der mangler på listen? Så send et pull request afsted e
 | API                                                                                                            | Type | Tilgængelighed |
 | -------------------------------------------------------------------------------------------------------------- |:----:| :------------: |
 | [Berlingske Meningsmålninger](http://www.b.dk/upload/webred/bmsandbox/opinion_poll/2015/pollofpolls.xml)       | XML | Public |
-| [Det Danske Filminstitut](http://www.dfi.dk/opendata.aspx)                                                     | XML | Public |
+| [Det Danske Filminstitut](https://www.dfi.dk/viden-om-film/filmdatabasen/aabne-data)                                                     | XML | Public |
 | [Folketinget](http://www.ft.dk/AabneData)                                                                      | JSON/XML | Public |
 | [HvemStemmerHvad](http://www.hvemstemmerhvad.dk/api/api.php) (information om politikere)                       | XML | Public |
 | ~~[Lav Linket Kortere](http://llk.dk/api)~~                                                                    | RAW/HTTP | Public |

@@ -4,11 +4,13 @@ on:
   pull_request:
     paths:
       - "README.md"
+      - "lychee.toml"
   push:
     branches:
       - master
     paths:
       - "README.md"
+      - "lychee.toml"
   schedule:
     # Every Monday at 06:00 UTC, so link rot is caught even without edits.
     - cron: "0 6 * * 1"
@@ -26,7 +28,7 @@ jobs:
         with:
           args: >-
             --no-progress
-            --accept 100..=103,200..=299,401,403,405,429
+            --config lychee.toml
             README.md
           fail: false
           jobSummary: true
