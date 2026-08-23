@@ -22,8 +22,15 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      # Informational, not a merge gate: this README links to ~70 mostly
+      # small/regional third-party sites. A meaningful chunk of those block
+      # non-browser or datacenter/CI traffic (bot protection), or return
+      # transient/nonstandard status codes, independent of whether the docs
+      # they point to still exist. That noise can't be fully whitelisted
+      # away without risking masking a real future break, so this job
+      # reports results (via the workflow run's job summary) for a human
+      # to review rather than failing the build on every third-party hiccup.
       - name: Link Checker
-        id: lychee
         uses: lycheeverse/lychee-action@v2
         with:
           args: >-
@@ -32,7 +39,3 @@ jobs:
             README.md
           fail: false
           jobSummary: true
-
-      - name: Fail on broken links
-        if: steps.lychee.outputs.exit_code != 0
-        run: exit 1
