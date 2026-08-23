@@ -25,15 +25,15 @@ Kender du et dansk API der mangler på listen? Så send et pull request afsted e
 | -------------------------------------------------------------------------------------------------------------- |:----:| :------------: |
 | [Dansk Supermarked](https://developer.dansksupermarked.dk/v1/api/reference/overview/)                          | JSON | Private |
 | [SAXO.com](http://api.saxo.com/)                                                                               | XML | Private |
-| [Dandomain – Order](https://support.dandomain.dk/webshop-hjaelp/api/api-documentation/api-order/) (API-nøgle oprettes af shopejer) | JSON | Private |
-| [Dandomain – Customer](https://support.dandomain.dk/webshop-hjaelp/api/api-documentation/api-customer/) (API-nøgle oprettes af shopejer) | JSON | Private |
-| [Dandomain – Product](https://support.dandomain.dk/webshop-hjaelp/api/api-documentation/api-product/) (API-nøgle oprettes af shopejer) | JSON | Private |
-| [Dandomain – ProductData](https://support.dandomain.dk/webshop-hjaelp/api/api-documentation/api-productdata/) (API-nøgle oprettes af shopejer) | JSON | Private |
-| [Dandomain – ProductTag](https://support.dandomain.dk/webshop-hjaelp/api/api-documentation/api-producttag/) (API-nøgle oprettes af shopejer) | JSON | Private |
-| [Dandomain – Settings](https://support.dandomain.dk/webshop-hjaelp/api/api-documentation/api-settings/) (API-nøgle oprettes af shopejer) | JSON | Private |
-| [Dandomain – RelatedData](https://support.dandomain.dk/webshop-hjaelp/api/api-documentation/api-relateddata/) (API-nøgle oprettes af shopejer) | JSON | Private |
-| [Dandomain – Authentication](https://support.dandomain.dk/webshop-hjaelp/api/api-documentation/api-authentification/) (API-nøgle oprettes af shopejer) | JSON | Private |
-| [Dandomain – Online Reference](https://support.dandomain.dk/webshop-hjaelp/api/api-documentation/api-online-reference/) (API-nøgle oprettes af shopejer) | JSON | Private |
+| [Dandomain – Order](https://support.dandomain.dk/webshop-hjaelp/api/api-documentation/api-order/) (API-funktionen skal aktiveres af support) | JSON | Private |
+| [Dandomain – Customer](https://support.dandomain.dk/webshop-hjaelp/api/api-documentation/api-customer/) (API-funktionen skal aktiveres af support) | JSON | Private |
+| [Dandomain – Product](https://support.dandomain.dk/webshop-hjaelp/api/api-documentation/api-product/) (API-funktionen skal aktiveres af support) | JSON | Private |
+| [Dandomain – ProductData](https://support.dandomain.dk/webshop-hjaelp/api/api-documentation/api-productdata/) (API-funktionen skal aktiveres af support) | JSON | Private |
+| [Dandomain – ProductTag](https://support.dandomain.dk/webshop-hjaelp/api/api-documentation/api-producttag/) (API-funktionen skal aktiveres af support) | JSON | Private |
+| [Dandomain – Settings](https://support.dandomain.dk/webshop-hjaelp/api/api-documentation/api-settings/) (API-funktionen skal aktiveres af support) | JSON | Private |
+| [Dandomain – RelatedData](https://support.dandomain.dk/webshop-hjaelp/api/api-documentation/api-relateddata/) (API-funktionen skal aktiveres af support) | JSON | Private |
+| [Dandomain – Authentication](https://support.dandomain.dk/webshop-hjaelp/api/api-documentation/api-authentification/) (API-funktionen skal aktiveres af support) | JSON | Private |
+| [Dandomain – Online Reference](https://support.dandomain.dk/webshop-hjaelp/api/api-documentation/api-online-reference/) (API-funktionen skal aktiveres af support) | JSON | Private |
 
 
 ## Historie
@@ -52,9 +52,9 @@ Kender du et dansk API der mangler på listen? Så send et pull request afsted e
 | [HostedShop](http://api-help.hostedshop.dk) (Wannafind & ScanNet)                                              | SOAP | Private |
 | [UnoEuro](https://www.unoeuro.com/docs/api.php)                                                                | JSON | Private |
 | [Simply.com](https://www.simply.com/en/docs/api/)                                                              | JSON | Private |
-| [ScanNet DNS](https://api.scannet.dk/dns/) (API-adgang skal oprettes via support)                              | JSON | Private |
-| [ScanNet Mail](https://api.scannet.dk/mail/) (API-adgang skal oprettes via support)                            | JSON | Private |
-| [ScanNet Invoicing](https://api.scannet.dk/invoicing/) (API-adgang skal oprettes via support)                  | JSON | Private |
+| [ScanNet DNS](https://api.scannet.dk/dns/) (API-funktionen skal aktiveres af support)                              | JSON | Private |
+| [ScanNet Mail](https://api.scannet.dk/mail/) (API-funktionen skal aktiveres af support)                            | JSON | Private |
+| [ScanNet Invoicing](https://api.scannet.dk/invoicing/) (API-funktionen skal aktiveres af support)                  | JSON | Private |
 
 
 ## Medier
