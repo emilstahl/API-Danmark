@@ -1,0 +1,41 @@
+name: Check README links
+
+on:
+  pull_request:
+    paths:
+      - "README.md"
+      - "lychee.toml"
+  push:
+    branches:
+      - master
+    paths:
+      - "README.md"
+      - "lychee.toml"
+  schedule:
+    # Every Monday at 06:00 UTC, so link rot is caught even without edits.
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+jobs:
+  lychee:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # Informational, not a merge gate: this README links to ~70 mostly
+      # small/regional third-party sites. A meaningful chunk of those block
+      # non-browser or datacenter/CI traffic (bot protection), or return
+      # transient/nonstandard status codes, independent of whether the docs
+      # they point to still exist. That noise can't be fully whitelisted
+      # away without risking masking a real future break, so this job
+      # reports results (via the workflow run's job summary) for a human
+      # to review rather than failing the build on every third-party hiccup.
+      - name: Link Checker
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: >-
+            --no-progress
+            --config lychee.toml
+            README.md
+          fail: false
+          jobSummary: true

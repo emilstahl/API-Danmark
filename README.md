@@ -9,12 +9,12 @@ Kender du et dansk API der mangler på listen? Så send et pull request afsted e
 | [ePay](http://tech.epay.dk/da/betalingswebservice)                                                             | JSON | Private |
 | [MobilePay](https://www.mobilepay.dk/da-dk/Developer/Pages/developer.aspx)                                     | JSON | Public |
 | [Paylike](https://github.com/paylike/api-docs)                                                                 | JSON | Private |
-| [QuickPay](https://quickpay.net/quickpayapi)                                                                   | JSON | Private |
+| [QuickPay](https://learn.quickpay.net/tech-talk/api/)                                                                   | JSON | Private |
 | [YourPay](http://api.yourpay.dk)                                                                               | JSON | Private |
 | [Wannafind](https://static.zitcom.dk/marketing/wannafind/paymentgateway_documentation.pdf)                     | HTML/Form | Private |
 | [DIBS](http://tech.dibspayment.com/D2/API)                                                                     | JSON | Private |
 | [Reepay](https://docs.reepay.com/api/)                                                                         | JSON | Private |
-| [AltaPay](https://altapay.com/technology/integration-manuals#download)                                         | JSON | Private |
+| [AltaPay](https://documentation.altapay.com/v2/Home/)                                         | JSON | Private |
 | [Scanpay](https://docs.scanpay.dk)                                                                             | JSON | Private |
 | [Nets Netaxept](https://shop.nets.eu/da/web/partners)                                                          | XML | Private |
 
@@ -41,14 +41,14 @@ Kender du et dansk API der mangler på listen? Så send et pull request afsted e
 | API                                                                                                            | Type | Tilgængelighed |
 | -------------------------------------------------------------------------------------------------------------- |:----:| :------------: |
 | [HostedShop](http://api-help.hostedshop.dk) (Wannafind & ScanNet)                                              | SOAP | Private |
-| [UnoEuro](https://www.unoeuro.com/docs/api.php)                                                                | JSON | Private |
+| [UnoEuro (nu Simply.com)](https://www.simply.com/en/docs/api/)                                                                | JSON | Private |
 
 
 ## Medier
 
 | API                                                                                                            | Type | Tilgængelighed |
 | -------------------------------------------------------------------------------------------------------------- |:----:| :------------: |
-| [DR](http://www.dr.dk/mu-online/)                                                                              | JSON | Public |
+| [DR](https://developer.dr.dk/)                                                                              | JSON | Public |
 | [TV2 Vejret API](https://vejret-api.tv2.dk) (Private API)                                                      | JSON/XML | Private |
 | [Vejret i din by](http://vejr.eu/pages/api-documentation)                                                      | JSON | Public |
 
@@ -66,7 +66,7 @@ Kender du et dansk API der mangler på listen? Så send et pull request afsted e
 | API                                                                                                            | Type | Tilgængelighed |
 | -------------------------------------------------------------------------------------------------------------- |:----:| :------------: |
 | [Danmarks Adressers Web API - DAWA](https://dawa.aws.dk/)                                                      | JSON | Public |
-| [Frekvenser](http://frekvens.erhvervsstyrelsen.dk/OffentligtAPI.pdf)                                           | JSON | Public |
+| [Frekvenser](https://frekvens.erhvervsstyrelsen.dk/OffentligtAPI_r04.pdf)                                           | JSON | Public |
 | [Mastedatabasen](https://mastedatabasen.dk/Viskort/ContentPages/DataFraDatabasen.aspx?callingapp=mastedb#webapi) | JSON/XML/KML | Public |
 | [Kortforsyningen](https://www.kortforsyningen.dk/content/webtjenester)                                         | JSON/XML | Private |
 | [Liste over APIer udgivet af det offentlige](http://datahub.virk.dk/data/search)                               | HTML | Public |
@@ -104,14 +104,14 @@ Kender du et dansk API der mangler på listen? Så send et pull request afsted e
 | [Dinero](https://api.dinero.dk/docs)                                                                           | JSON | Private |
 | [e-conomic](https://restdocs.e-conomic.com)                                                                    | JSON | Private |
 | [DynAccount](https://dynaccount.dk/funktioner/api-integration/)                                                | JSON | Private |
-| [Uniconta](http://www.uniconta.com/da/uniconta-api/)                                                           | .NET | Private |
+| [Uniconta](https://www.uniconta.com/developers/)                                                           | .NET | Private |
 | [Visma](https://developer.vismaonline.com/)                                                                    | JSON | Private |
 
 ## Lønsystemer
 
 | API                                                                                                            | Type | Tilgængelighed |
 | -------------------------------------------------------------------------------------------------------------- |:----:| :------------: |
-| [Zenegy](https://zenegy.com/api-og-dokumentation/)                                                             | JSON | Private |
+| [Zenegy](https://developers.zenegy.com/)                                                             | JSON | Private |
 
 ## Reklamer
 
@@ -134,13 +134,13 @@ Kender du et dansk API der mangler på listen? Så send et pull request afsted e
 | [Heyloyalty](https://support.heyloyalty.com/hc/en-us/articles/115001593169-3-8-API)                            | JSON | Private |
 | [Ubivox](https://support.ubivox.dk/artikler/introduktion-til-integration-i-ubivox/)                            | Forskellige | Private |
 | [Bullsender](https://api.bullsender.com)                                                                		 | JSON | Private |
-| [eMailPlatform](http://mailmailmail.net/xmlguide/)                                                             | XML | Private |
+| [eMailPlatform](https://emailplatform.com/api/php/)                                                             | XML | Private |
 
 ## Statistisk
 
 | API                                                                                                            | Type | Tilgængelighed |
 | -------------------------------------------------------------------------------------------------------------- |:----:| :------------: |
-| [Danmarks Statistik](http://www.dst.dk/da/Statistik/statistikbanken/api)                                       | JSON/XML | Public |
+| [Danmarks Statistik](https://www.dst.dk/da/Statistik/hjaelp-til-statistikbanken/api)                                       | JSON/XML | Public |
 
 
 ## Telefoni
@@ -175,7 +175,7 @@ Kender du et dansk API der mangler på listen? Så send et pull request afsted e
 | API                                                                                                            | Type | Tilgængelighed |
 | -------------------------------------------------------------------------------------------------------------- |:----:| :------------: |
 | [Berlingske Meningsmålninger](http://www.b.dk/upload/webred/bmsandbox/opinion_poll/2015/pollofpolls.xml)       | XML | Public |
-| [Det Danske Filminstitut](http://www.dfi.dk/opendata.aspx)                                                     | XML | Public |
+| [Det Danske Filminstitut](https://www.dfi.dk/viden-om-film/filmdatabasen/aabne-data)                                                     | XML | Public |
 | [Folketinget](http://www.ft.dk/AabneData)                                                                      | JSON/XML | Public |
 | [HvemStemmerHvad](http://www.hvemstemmerhvad.dk/api/api.php) (information om politikere)                       | XML | Public |
 | ~~[Lav Linket Kortere](http://llk.dk/api)~~                                                                    | RAW/HTTP | Public |

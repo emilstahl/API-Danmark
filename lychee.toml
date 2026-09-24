@@ -1,0 +1,23 @@
+# Config for the "Check README links" workflow (.github/workflows/link-check.yml).
+# See https://lychee.rs/docs/configuration/config-file for all options.
+
+# Many small/regional sites in this list block non-browser clients or
+# datacenter/CI IP ranges outright; a real browser UA cuts down on that.
+user_agent = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"
+
+timeout = 20
+retry_wait_time = 5
+max_retries = 3
+
+# Codes that mean "reachable, just not happy about being probed by a bot"
+# rather than "actually broken" — this list is mostly private/paid API
+# docs, so bot-blocking (401/403/405/429) is expected background noise.
+accept = ["100..=103", "200..=299", "401", "403", "405", "429"]
+
+# Entries intentionally kept as struck-through / known-dead historical
+# references (see README.md) — checking them would just fail forever.
+exclude = [
+  "http://mfs.dk/soeg-i-soefartshistorien/api",
+  "http://www.miljoeportal.dk/soegmiljoedata/soeg_areal/Sider/download%20data.aspx",
+  "http://llk.dk/api",
+]
